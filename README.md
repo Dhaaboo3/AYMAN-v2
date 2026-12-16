@@ -1,5 +1,5 @@
 # AYMAN — AI Assistant Platform
-
+![AYMAN v2](Images/ayman-v2pic.png)
 AYMAN is a modular AI-assistant project built with **C# and .NET 11**. Its current codebase focuses on a provider-based AI brain, conversation handling, and persistent memory using **Entity Framework Core and SQL Server**.
 
 > **Project status:** This repository contains the foundational Brain, provider, storage, and test projects. Features such as Somali speech, desktop vision, Windows computer control, cinematic video generation, and production DevOps are product goals for future implementation; they should not be considered complete merely because they appear in this roadmap.
