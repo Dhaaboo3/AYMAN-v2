@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Images/">
+    <File Path="../../../OneDrive/Pictures/ayman-v2pic.png" />
+  </Folder>
   <Project Path="AYMAN.Brain.Core/AYMAN.Brain.Core.csproj" />
   <Project Path="AYMAN.Brain.Providers/AYMAN.Brain.Providers.csproj" />
   <Project Path="AYMAN.Brain.Storage/AYMAN.Brain.Storage.csproj" />
